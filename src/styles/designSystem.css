@@ -1,0 +1,267 @@
+/**
+ * PowerDoc Design System CSS
+ * 
+ * This file contains CSS variables and utility classes based on the PowerDoc design system.
+ * It can be imported into specific components without affecting the global styles.
+ */
+
+:root {
+  /* Color Variables */
+  --powerdoc-primary: #322266;
+  --powerdoc-secondary: #5289BC;
+  --powerdoc-supporting-blue: #5289BC;
+  --powerdoc-supporting-red: #E83A6F;
+  --powerdoc-supporting-purple: #5289BC;
+  
+  /* Status Colors */
+  --powerdoc-status-success: #10B981;
+  --powerdoc-status-warning: #F59E0B;
+  --powerdoc-status-error: #EF4444;
+  --powerdoc-status-info: #3B82F6;
+  
+  /* Neutral Colors */
+  --powerdoc-white: #FFFFFF;
+  --powerdoc-black: #000000;
+  --powerdoc-dark-bg: #1E1E1E;
+  --powerdoc-gray-50: #F9FAFB;
+  --powerdoc-gray-100: #F3F4F6;
+  --powerdoc-gray-200: #E5E7EB;
+  --powerdoc-gray-300: #D1D5DB;
+  --powerdoc-gray-400: #9CA3AF;
+  --powerdoc-gray-500: #6B7280;
+  --powerdoc-gray-600: #4B5563;
+  --powerdoc-gray-700: #374151;
+  --powerdoc-gray-800: #1F2937;
+  --powerdoc-gray-900: #111827;
+  
+  /* Typography */
+  --powerdoc-font-family: 'Poppins', sans-serif;
+  
+  /* Spacing */
+  --powerdoc-spacing-xs: 0.25rem;   /* 4px */
+  --powerdoc-spacing-sm: 0.5rem;    /* 8px */
+  --powerdoc-spacing-md: 1rem;      /* 16px */
+  --powerdoc-spacing-lg: 1.5rem;    /* 24px */
+  --powerdoc-spacing-xl: 2rem;      /* 32px */
+  --powerdoc-spacing-2xl: 2.5rem;   /* 40px */
+  --powerdoc-spacing-3xl: 3rem;     /* 48px */
+  
+  /* Border Radius */
+  --powerdoc-radius-none: 0;
+  --powerdoc-radius-sm: 0.125rem;   /* 2px */
+  --powerdoc-radius-md: 0.375rem;   /* 6px */
+  --powerdoc-radius-lg: 0.5rem;     /* 8px */
+  --powerdoc-radius-xl: 0.75rem;    /* 12px */
+  --powerdoc-radius-2xl: 1rem;      /* 16px */
+  --powerdoc-radius-full: 9999px;   /* Circle/Pill */
+  
+  /* Shadows */
+  --powerdoc-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --powerdoc-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --powerdoc-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --powerdoc-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Dark Theme - as shown in the screenshot */
+.powerdoc-dark {
+  background-color: var(--powerdoc-dark-bg);
+  color: var(--powerdoc-white);
+}
+
+/* Typography Classes */
+.powerdoc-font {
+  font-family: var(--powerdoc-font-family);
+}
+
+.powerdoc-text-xs {
+  font-size: 0.75rem;
+}
+.powerdoc-text-sm {
+  font-size: 0.875rem;
+}
+.powerdoc-text-base {
+  font-size: 1rem;
+}
+.powerdoc-text-lg {
+  font-size: 1.125rem;
+}
+.powerdoc-text-xl {
+  font-size: 1.25rem;
+}
+.powerdoc-text-2xl {
+  font-size: 1.5rem;
+}
+.powerdoc-text-3xl {
+  font-size: 1.875rem;
+}
+.powerdoc-text-4xl {
+  font-size: 2.25rem;
+}
+.powerdoc-text-5xl {
+  font-size: 3rem;
+}
+
+/* Font Weight */
+.powerdoc-font-light {
+  font-weight: 300;
+}
+.powerdoc-font-regular {
+  font-weight: 400;
+}
+.powerdoc-font-medium {
+  font-weight: 500;
+}
+.powerdoc-font-semibold {
+  font-weight: 600;
+}
+.powerdoc-font-bold {
+  font-weight: 700;
+}
+.powerdoc-font-extrabold {
+  font-weight: 800;
+}
+
+/* Colors */
+.powerdoc-text-primary {
+  color: var(--powerdoc-primary);
+}
+.powerdoc-text-secondary {
+  color: var(--powerdoc-secondary);
+}
+.powerdoc-text-supporting-blue {
+  color: var(--powerdoc-supporting-blue);
+}
+.powerdoc-text-supporting-red {
+  color: var(--powerdoc-supporting-red);
+}
+.powerdoc-text-supporting-purple {
+  color: var(--powerdoc-supporting-purple);
+}
+.powerdoc-text-white {
+  color: var(--powerdoc-white);
+}
+
+/* Background Colors */
+.powerdoc-bg-primary {
+  background-color: var(--powerdoc-primary);
+}
+.powerdoc-bg-secondary {
+  background-color: var(--powerdoc-secondary);
+}
+.powerdoc-bg-supporting-blue {
+  background-color: var(--powerdoc-supporting-blue);
+}
+.powerdoc-bg-supporting-red {
+  background-color: var(--powerdoc-supporting-red);
+}
+.powerdoc-bg-supporting-purple {
+  background-color: var(--powerdoc-supporting-purple);
+}
+.powerdoc-bg-dark {
+  background-color: var(--powerdoc-dark-bg);
+}
+
+/* Button Styles */
+.powerdoc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--powerdoc-radius-md);
+  padding: var(--powerdoc-spacing-sm) var(--powerdoc-spacing-lg);
+  font-family: var(--powerdoc-font-family);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.powerdoc-btn-primary {
+  background-color: var(--powerdoc-primary);
+  color: var(--powerdoc-white);
+}
+
+.powerdoc-btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.powerdoc-btn-secondary {
+  background-color: var(--powerdoc-secondary);
+  color: var(--powerdoc-white);
+}
+
+.powerdoc-btn-secondary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.powerdoc-btn-outline {
+  background-color: transparent;
+  color: var(--powerdoc-primary);
+  border: 1px solid var(--powerdoc-primary);
+}
+
+.powerdoc-btn-outline:hover {
+  background-color: rgba(50, 34, 102, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Button Sizes - as shown in screenshot */
+.powerdoc-btn-sm {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.powerdoc-btn-md {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+.powerdoc-btn-lg {
+  padding: 0.75rem 1.25rem;
+  font-size: 1.125rem;
+}
+
+/* Card Styles */
+.powerdoc-card {
+  background-color: var(--powerdoc-white);
+  border-radius: var(--powerdoc-radius-lg);
+  padding: var(--powerdoc-spacing-lg);
+  box-shadow: var(--powerdoc-shadow-sm);
+  border: 1px dashed var(--powerdoc-gray-200);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Dark theme card */
+.powerdoc-dark .powerdoc-card {
+  background-color: var(--powerdoc-dark-bg);
+  border: 1px dashed var(--powerdoc-gray-600);
+}
+
+.powerdoc-card:hover {
+  box-shadow: var(--powerdoc-shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Input Styles */
+.powerdoc-input {
+  background-color: var(--powerdoc-white);
+  border: 1px solid var(--powerdoc-gray-300);
+  border-radius: var(--powerdoc-radius-md);
+  padding: var(--powerdoc-spacing-sm) var(--powerdoc-spacing-md);
+  font-family: var(--powerdoc-font-family);
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.powerdoc-input:focus {
+  outline: none;
+  border-color: var(--powerdoc-primary);
+  box-shadow: 0 0 0 3px rgba(50, 34, 102, 0.1);
+}
+
+.powerdoc-input-error {
+  border-color: var(--powerdoc-status-error);
+}
+
+.powerdoc-input-error:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+} 
